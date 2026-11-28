@@ -600,22 +600,22 @@
       "label": "Division 7 South West (2026-2027)"
     },
     "stats": {
-      "played": "10",
-      "won": "8",
+      "played": "11",
+      "won": "9",
       "drawn": "2",
       "lost": "0",
-      "goalsFor": "25",
+      "goalsFor": "26",
       "goalsAgainst": "9",
-      "goalDiff": "16",
-      "points": "26",
-      "ppg": "2.60"
+      "goalDiff": "17",
+      "points": "29",
+      "ppg": "2.64"
     },
     "form": [
       {
-        "result": "D"
+        "result": "W"
       },
       {
-        "result": "W"
+        "result": "D"
       },
       {
         "result": "W"

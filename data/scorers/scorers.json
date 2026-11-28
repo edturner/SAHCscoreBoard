@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28T12:30:25+00:00",
+  "generated_at": "2026-11-28T12:32:37+00:00",
   "season_label": "2026/27 season",
   "match_day": {
-    "date": "2026-11-21",
-    "label": "Sat 21 & Sun 22 November"
+    "date": "2026-11-28",
+    "label": "Saturday 28 November"
   },
   "season": {
     "M": [
@@ -114,76 +114,15 @@
   "match_day_scorers": {
     "M": [
       {
-        "name": "David Williams",
-        "goals": 6,
-        "squad": "3s"
-      },
-      {
-        "name": "Martin Jones",
-        "goals": 2,
-        "squad": "5s"
-      },
-      {
-        "name": "Adam Wells",
-        "goals": 1,
-        "squad": "4s"
-      },
-      {
-        "name": "Andrew Tyler",
-        "goals": 1,
-        "squad": "3s"
-      },
-      {
-        "name": "Arlo Balmforth",
+        "name": "Tony Lees",
         "goals": 1,
         "squad": "9s"
-      },
-      {
-        "name": "Benjamin West",
-        "goals": 1,
-        "squad": "5s"
-      },
-      {
-        "name": "Charlie Bowskill",
-        "goals": 1,
-        "squad": "1s"
-      },
-      {
-        "name": "Edward Burns",
-        "goals": 1,
-        "squad": "3s"
       }
     ],
-    "F": [
-      {
-        "name": "Hannah Cole",
-        "goals": 1,
-        "squad": "4s"
-      },
-      {
-        "name": "Katy Hart",
-        "goals": 1,
-        "squad": "2s"
-      },
-      {
-        "name": "Lizzie Baylis",
-        "goals": 1,
-        "squad": "1s"
-      },
-      {
-        "name": "Molly Hobson",
-        "goals": 1,
-        "squad": "1s"
-      },
-      {
-        "name": "Sian Gill",
-        "goals": 1,
-        "squad": "2s"
-      }
-    ]
+    "F": []
   },
   "coverage": {
-    "results": 164,
-    "with_team_sheet": 159
+    "results": 165,
+    "with_team_sheet": 160
   }
 }

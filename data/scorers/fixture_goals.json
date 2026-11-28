@@ -2855,5 +2855,20 @@
         ]
       }
     }
+  },
+  "ec56011d-dfe8-4043-9cce-0cac31562d70": {
+    "day": "2026-11-28",
+    "teams": {
+      "2d0cbcaa-ddfe-4aa9-ba90-47f28ee800e1": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "30a74c54e4d6",
+            "name": "Tony Lees",
+            "goals": 1
+          }
+        ]
+      }
+    }
   }
 }
