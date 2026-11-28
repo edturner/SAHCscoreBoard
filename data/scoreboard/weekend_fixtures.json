@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:10:11.134512+00:00",
+  "generated_at": "2026-11-28T14:15:14.741609+00:00",
   "weekend": {
     "saturday": "2026-11-28",
     "sunday": "2026-11-29"
@@ -44,10 +44,10 @@
       "kickoff": "12:00",
       "division": "Division 5 South West",
       "location": "Home",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "c7960e76-35e6-4e2e-b751-e49974828ea1",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 4,
+      "away_score": 4,
       "_ha": "h"
     },
     {
@@ -151,10 +151,10 @@
       "kickoff": "11:00",
       "division": "Division 5 South West",
       "location": "Away",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "ed836841-0a7c-4c10-bcad-0ff79ee9593b",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 2,
+      "away_score": 6,
       "_ha": "a"
     },
     {
@@ -166,10 +166,10 @@
       "kickoff": "12:30",
       "division": "Division 4 South West",
       "location": "Away",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "ffd71cd8-e6c5-45db-a32c-48d139e3c017",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 4,
       "_ha": "a"
     },
     {
