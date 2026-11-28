@@ -2871,6 +2871,15 @@
       }
     }
   },
+  "c7960e76-35e6-4e2e-b751-e49974828ea1": {
+    "day": "2026-11-28",
+    "teams": {
+      "3896f4e5-7d73-483b-b735-31f976ed7312": {
+        "sheet": false,
+        "scorers": []
+      }
+    }
+  },
   "ec56011d-dfe8-4043-9cce-0cac31562d70": {
     "day": "2026-11-28",
     "teams": {
@@ -2890,8 +2899,19 @@
     "day": "2026-11-28",
     "teams": {
       "61325529-1ddf-4011-9913-2073c8f457f7": {
-        "sheet": false,
-        "scorers": []
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "bea7ff29b7a5",
+            "name": "Samuel Davey",
+            "goals": 4
+          },
+          {
+            "player": "61a03abc4e67",
+            "name": "Matthew Stevens",
+            "goals": 1
+          }
+        ]
       }
     }
   }

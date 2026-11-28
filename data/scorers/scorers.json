@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:30:23+00:00",
+  "generated_at": "2026-11-28T14:32:28+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -28,6 +28,11 @@
         "squad": "5s"
       },
       {
+        "name": "Samuel Davey",
+        "goals": 7,
+        "squad": "7s"
+      },
+      {
         "name": "David Williams",
         "goals": 6,
         "squad": "3s"
@@ -51,11 +56,6 @@
         "name": "Ashley Dawes",
         "goals": 5,
         "squad": "3s"
-      },
-      {
-        "name": "Robert Shearer",
-        "goals": 5,
-        "squad": "1s"
       }
     ],
     "F": [
@@ -114,6 +114,16 @@
   "match_day_scorers": {
     "M": [
       {
+        "name": "Samuel Davey",
+        "goals": 4,
+        "squad": "7s"
+      },
+      {
+        "name": "Matthew Stevens",
+        "goals": 1,
+        "squad": "7s"
+      },
+      {
         "name": "Tony Lees",
         "goals": 1,
         "squad": "9s"
@@ -128,7 +138,7 @@
     ]
   },
   "coverage": {
-    "results": 167,
-    "with_team_sheet": 161
+    "results": 168,
+    "with_team_sheet": 162
   }
 }
