@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:30:30+00:00",
+  "generated_at": "2026-11-28T18:32:34+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -90,6 +90,11 @@
         "squad": "3s"
       },
       {
+        "name": "Erin Hugo",
+        "goals": 4,
+        "squad": "2s"
+      },
+      {
         "name": "Georgina Hampson",
         "goals": 4,
         "squad": "1s"
@@ -103,11 +108,6 @@
         "name": "Amy Kee",
         "goals": 3,
         "squad": "3s"
-      },
-      {
-        "name": "Elizabeth Cleverly",
-        "goals": 3,
-        "squad": "4s"
       }
     ]
   },
@@ -156,6 +156,11 @@
     ],
     "F": [
       {
+        "name": "Erin Hugo",
+        "goals": 1,
+        "squad": "2s"
+      },
+      {
         "name": "Louise Wilding",
         "goals": 1,
         "squad": "6s"
@@ -168,7 +173,7 @@
     ]
   },
   "coverage": {
-    "results": 175,
-    "with_team_sheet": 169
+    "results": 176,
+    "with_team_sheet": 170
   }
 }

@@ -2856,6 +2856,21 @@
       }
     }
   },
+  "1f5bbbe4-0f1c-4000-88aa-f94e3dcd7851": {
+    "day": "2026-11-28",
+    "teams": {
+      "a5b838ee-1d9d-491e-b1bb-f05388eff199": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "3ef38a506c43",
+            "name": "Erin Hugo",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "28c9508f-5098-49e9-a829-fd68ad4593a8": {
     "day": "2026-11-28",
     "teams": {
