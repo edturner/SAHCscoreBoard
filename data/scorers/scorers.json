@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:15:26+00:00",
+  "generated_at": "2026-11-28T17:20:37+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -124,6 +124,11 @@
         "squad": "6s"
       },
       {
+        "name": "Ed Turner",
+        "goals": 2,
+        "squad": "3s"
+      },
+      {
         "name": "James Durham",
         "goals": 2,
         "squad": "5s"
@@ -139,19 +144,14 @@
         "squad": "8s"
       },
       {
+        "name": "Edward Burns",
+        "goals": 1,
+        "squad": "3s"
+      },
+      {
         "name": "Hamish Clark",
         "goals": 1,
         "squad": "6s"
-      },
-      {
-        "name": "Matthew Stevens",
-        "goals": 1,
-        "squad": "7s"
-      },
-      {
-        "name": "Ronan Hewit",
-        "goals": 1,
-        "squad": "5s"
       }
     ],
     "F": [
@@ -163,7 +163,7 @@
     ]
   },
   "coverage": {
-    "results": 171,
-    "with_team_sheet": 166
+    "results": 172,
+    "with_team_sheet": 167
   }
 }
