@@ -3040,6 +3040,21 @@
       }
     }
   },
+  "f9e1e944-8125-4298-943c-f507f282e636": {
+    "day": "2026-11-28",
+    "teams": {
+      "b00d4fe3-eacf-4b31-92cf-4ec4798eb44e": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "f00f8a4c42b1",
+            "name": "Amy Kee",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "fb888ba5-cfc8-41d4-b72c-b5e461f7adad": {
     "day": "2026-11-28",
     "teams": {

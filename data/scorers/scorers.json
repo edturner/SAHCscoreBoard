@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:40:30+00:00",
+  "generated_at": "2026-11-28T19:45:46+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -90,6 +90,11 @@
         "squad": "3s"
       },
       {
+        "name": "Amy Kee",
+        "goals": 4,
+        "squad": "3s"
+      },
+      {
         "name": "Erin Hugo",
         "goals": 4,
         "squad": "2s"
@@ -103,11 +108,6 @@
         "name": "Karen Archer",
         "goals": 4,
         "squad": "5s"
-      },
-      {
-        "name": "Amy Kee",
-        "goals": 3,
-        "squad": "3s"
       }
     ]
   },
@@ -161,6 +161,11 @@
         "squad": "8s"
       },
       {
+        "name": "Amy Kee",
+        "goals": 1,
+        "squad": "3s"
+      },
+      {
         "name": "Erin Hugo",
         "goals": 1,
         "squad": "2s"
@@ -183,7 +188,7 @@
     ]
   },
   "coverage": {
-    "results": 178,
-    "with_team_sheet": 173
+    "results": 179,
+    "with_team_sheet": 174
   }
 }
