@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:30:29+00:00",
+  "generated_at": "2026-11-28T13:32:33+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -119,10 +119,16 @@
         "squad": "9s"
       }
     ],
-    "F": []
+    "F": [
+      {
+        "name": "Lucy Briscoe",
+        "goals": 1,
+        "squad": "4s"
+      }
+    ]
   },
   "coverage": {
-    "results": 165,
-    "with_team_sheet": 160
+    "results": 167,
+    "with_team_sheet": 161
   }
 }
