@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T16:35:26+00:00",
+  "generated_at": "2026-11-28T16:40:42+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -134,6 +134,11 @@
         "squad": "5s"
       },
       {
+        "name": "Bob Morris",
+        "goals": 1,
+        "squad": "8s"
+      },
+      {
         "name": "Hamish Clark",
         "goals": 1,
         "squad": "6s"
@@ -147,11 +152,6 @@
         "name": "Ronan Hewit",
         "goals": 1,
         "squad": "5s"
-      },
-      {
-        "name": "Sandipan Chanda",
-        "goals": 1,
-        "squad": "6s"
       }
     ],
     "F": [
@@ -163,7 +163,7 @@
     ]
   },
   "coverage": {
-    "results": 170,
-    "with_team_sheet": 165
+    "results": 171,
+    "with_team_sheet": 166
   }
 }

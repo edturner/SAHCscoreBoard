@@ -2871,6 +2871,21 @@
       }
     }
   },
+  "6b7b1d85-3c4a-4dbd-85a0-2bf8fe555fe8": {
+    "day": "2026-11-28",
+    "teams": {
+      "5949dcf2-d51f-4e27-9bd3-0639e58261c6": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "6b9d4b2bb212",
+            "name": "Bob Morris",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "c7960e76-35e6-4e2e-b751-e49974828ea1": {
     "day": "2026-11-28",
     "teams": {
