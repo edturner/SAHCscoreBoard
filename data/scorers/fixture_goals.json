@@ -2914,5 +2914,30 @@
         ]
       }
     }
+  },
+  "ffd71cd8-e6c5-45db-a32c-48d139e3c017": {
+    "day": "2026-11-28",
+    "teams": {
+      "f657d2bb-dafe-4b84-8b33-2c51c690bd5c": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "3c6ffea0dc16",
+            "name": "James Durham",
+            "goals": 2
+          },
+          {
+            "player": "53ed7d98e1e7",
+            "name": "Benjamin West",
+            "goals": 1
+          },
+          {
+            "player": "09baa30ab230",
+            "name": "Ronan Hewit",
+            "goals": 1
+          }
+        ]
+      }
+    }
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:32:28+00:00",
+  "generated_at": "2026-11-28T14:35:31+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -119,9 +119,24 @@
         "squad": "7s"
       },
       {
+        "name": "James Durham",
+        "goals": 2,
+        "squad": "5s"
+      },
+      {
+        "name": "Benjamin West",
+        "goals": 1,
+        "squad": "5s"
+      },
+      {
         "name": "Matthew Stevens",
         "goals": 1,
         "squad": "7s"
+      },
+      {
+        "name": "Ronan Hewit",
+        "goals": 1,
+        "squad": "5s"
       },
       {
         "name": "Tony Lees",
@@ -138,7 +153,7 @@
     ]
   },
   "coverage": {
-    "results": 168,
-    "with_team_sheet": 162
+    "results": 169,
+    "with_team_sheet": 163
   }
 }
