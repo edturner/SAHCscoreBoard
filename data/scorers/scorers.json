@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:35:25+00:00",
+  "generated_at": "2026-11-28T17:40:26+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -53,9 +53,9 @@
         "squad": "4s"
       },
       {
-        "name": "Ashley Dawes",
-        "goals": 5,
-        "squad": "3s"
+        "name": "Zakariah Mohammedbhai",
+        "goals": 6,
+        "squad": "2s"
       }
     ],
     "F": [
@@ -163,7 +163,7 @@
     ]
   },
   "coverage": {
-    "results": 172,
-    "with_team_sheet": 167
+    "results": 173,
+    "with_team_sheet": 168
   }
 }
