@@ -2881,6 +2881,21 @@
       }
     }
   },
+  "4c0b611c-96f6-4ed0-80ca-a22e0dcae3d0": {
+    "day": "2026-11-28",
+    "teams": {
+      "30cc8f2b-3eae-47fb-a5fb-f0b976c3d3a2": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "9e20138931e4",
+            "name": "Louise Wilding",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "6b0c8ed2-17fe-4d07-a217-79be1a553dff": {
     "day": "2026-11-28",
     "teams": {
@@ -2908,6 +2923,15 @@
             "goals": 1
           }
         ]
+      }
+    }
+  },
+  "9618fb86-5c44-4f7d-89f1-d3085c196775": {
+    "day": "2026-11-28",
+    "teams": {
+      "3d7ecaa8-5810-4721-9e4c-a8cea9ff8581": {
+        "sheet": false,
+        "scorers": []
       }
     }
   },

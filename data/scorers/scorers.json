@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T17:40:26+00:00",
+  "generated_at": "2026-11-28T17:45:32+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -75,14 +75,14 @@
         "squad": "3s"
       },
       {
+        "name": "Louise Wilding",
+        "goals": 6,
+        "squad": "6s"
+      },
+      {
         "name": "Sammie Archer-Overall",
         "goals": 6,
         "squad": "3s"
-      },
-      {
-        "name": "Louise Wilding",
-        "goals": 5,
-        "squad": "6s"
       },
       {
         "name": "Sarah Embrey",
@@ -156,6 +156,11 @@
     ],
     "F": [
       {
+        "name": "Louise Wilding",
+        "goals": 1,
+        "squad": "6s"
+      },
+      {
         "name": "Lucy Briscoe",
         "goals": 1,
         "squad": "4s"
@@ -163,7 +168,7 @@
     ]
   },
   "coverage": {
-    "results": 173,
-    "with_team_sheet": 168
+    "results": 175,
+    "with_team_sheet": 169
   }
 }
