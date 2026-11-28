@@ -82,18 +82,21 @@
       "label": "Premier Division (2026-2027)"
     },
     "stats": {
-      "played": "9",
+      "played": "10",
       "won": "2",
       "drawn": "2",
-      "lost": "5",
-      "goalsFor": "16",
-      "goalsAgainst": "28",
-      "goalDiff": "-12",
+      "lost": "6",
+      "goalsFor": "17",
+      "goalsAgainst": "30",
+      "goalDiff": "-13",
       "points": "8",
-      "ppg": "0.89"
+      "ppg": "0.80"
     },
     "form": [
       {
+        "result": "L"
+      },
+      {
         "result": "D"
       },
       {
@@ -101,9 +104,6 @@
       },
       {
         "result": "L"
-      },
-      {
-        "result": "D"
       },
       {
         "result": "D"
@@ -193,15 +193,15 @@
       "label": "Division 2 South West (2026-2027)"
     },
     "stats": {
-      "played": "9",
-      "won": "8",
+      "played": "10",
+      "won": "9",
       "drawn": "0",
       "lost": "1",
-      "goalsFor": "41",
-      "goalsAgainst": "13",
-      "goalDiff": "28",
-      "points": "24",
-      "ppg": "2.67"
+      "goalsFor": "45",
+      "goalsAgainst": "14",
+      "goalDiff": "31",
+      "points": "27",
+      "ppg": "2.70"
     },
     "form": [
       {
@@ -230,21 +230,24 @@
       "label": "Division 3 South West (2026-2027)"
     },
     "stats": {
-      "played": "10",
-      "won": "5",
+      "played": "11",
+      "won": "6",
       "drawn": "3",
       "lost": "2",
-      "goalsFor": "24",
+      "goalsFor": "25",
       "goalsAgainst": "18",
-      "goalDiff": "6",
-      "points": "18",
-      "ppg": "1.80"
+      "goalDiff": "7",
+      "points": "21",
+      "ppg": "1.91"
     },
     "form": [
       {
         "result": "W"
       },
       {
+        "result": "W"
+      },
+      {
         "result": "D"
       },
       {
@@ -252,9 +255,6 @@
       },
       {
         "result": "W"
-      },
-      {
-        "result": "D"
       }
     ]
   },
@@ -430,6 +430,9 @@
         "result": "D"
       },
       {
+        "result": "D"
+      },
+      {
         "result": "L"
       },
       {
@@ -437,9 +440,6 @@
       },
       {
         "result": "W"
-      },
-      {
-        "result": "L"
       }
     ]
   },
