@@ -137,13 +137,13 @@
         "result": "W"
       },
       {
-        "result": "L"
+        "result": "W"
       },
       {
         "result": "L"
       },
       {
-        "result": "D"
+        "result": "L"
       }
     ]
   },
@@ -353,6 +353,9 @@
     },
     "form": [
       {
+        "result": "W"
+      },
+      {
         "result": "D"
       },
       {
@@ -363,9 +366,6 @@
       },
       {
         "result": "D"
-      },
-      {
-        "result": "W"
       }
     ]
   },
@@ -575,16 +575,16 @@
     },
     "form": [
       {
-        "result": "L"
-      },
-      {
-        "result": "L"
-      },
-      {
-        "result": "L"
-      },
-      {
         "result": "W"
+      },
+      {
+        "result": "L"
+      },
+      {
+        "result": "L"
+      },
+      {
+        "result": "L"
       },
       {
         "result": "W"
