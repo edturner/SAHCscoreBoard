@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T13:05:14.670299+00:00",
+  "generated_at": "2026-11-28T13:10:17.967330+00:00",
   "weekend": {
     "saturday": "2026-11-28",
     "sunday": "2026-11-29"
@@ -14,10 +14,10 @@
       "kickoff": "10:30",
       "division": "Division 7 South West",
       "location": "Home",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "ec56011d-dfe8-4043-9cce-0cac31562d70",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 1,
+      "away_score": 0,
       "_ha": "h"
     },
     {
@@ -29,10 +29,10 @@
       "kickoff": "11:00",
       "division": "Division 2 South West",
       "location": "Home",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "6b0c8ed2-17fe-4d07-a217-79be1a553dff",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 1,
+      "away_score": 0,
       "_ha": "h"
     },
     {
