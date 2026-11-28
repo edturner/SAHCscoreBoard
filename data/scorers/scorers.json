@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:45:39+00:00",
+  "generated_at": "2026-11-28T18:50:39+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -184,6 +184,6 @@
   },
   "coverage": {
     "results": 178,
-    "with_team_sheet": 172
+    "with_team_sheet": 173
   }
 }

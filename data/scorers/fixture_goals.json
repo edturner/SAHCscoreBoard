@@ -2945,8 +2945,14 @@
     "day": "2026-11-28",
     "teams": {
       "3d7ecaa8-5810-4721-9e4c-a8cea9ff8581": {
-        "sheet": false,
-        "scorers": []
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "54bb5116efc3",
+            "name": "Nicholas Barton",
+            "goals": 1
+          }
+        ]
       }
     }
   },
