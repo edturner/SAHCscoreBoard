@@ -45,15 +45,15 @@
       "label": "Women's Conference Midlands (2026-2027)"
     },
     "stats": {
-      "played": "9",
+      "played": "10",
       "won": "3",
       "drawn": "3",
-      "lost": "3",
+      "lost": "4",
       "goalsFor": "10",
-      "goalsAgainst": "11",
-      "goalDiff": "-1",
+      "goalsAgainst": "14",
+      "goalDiff": "-4",
       "points": "12",
-      "ppg": "1.33"
+      "ppg": "1.20"
     },
     "form": [
       {
@@ -304,15 +304,15 @@
       "label": "Division 4 South West (2026-2027)"
     },
     "stats": {
-      "played": "9",
-      "won": "8",
+      "played": "10",
+      "won": "9",
       "drawn": "0",
       "lost": "1",
-      "goalsFor": "28",
+      "goalsFor": "32",
       "goalsAgainst": "9",
-      "goalDiff": "19",
-      "points": "24",
-      "ppg": "2.67"
+      "goalDiff": "23",
+      "points": "27",
+      "ppg": "2.70"
     },
     "form": [
       {
@@ -378,15 +378,15 @@
       "label": "Division 5 South West (2026-2027)"
     },
     "stats": {
-      "played": "10",
+      "played": "11",
       "won": "6",
-      "drawn": "0",
+      "drawn": "1",
       "lost": "4",
-      "goalsFor": "29",
-      "goalsAgainst": "23",
+      "goalsFor": "33",
+      "goalsAgainst": "27",
       "goalDiff": "6",
-      "points": "18",
-      "ppg": "1.80"
+      "points": "19",
+      "ppg": "1.73"
     },
     "form": [
       {
