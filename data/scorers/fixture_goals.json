@@ -3034,6 +3034,35 @@
       }
     }
   },
+  "fb888ba5-cfc8-41d4-b72c-b5e461f7adad": {
+    "day": "2026-11-28",
+    "teams": {
+      "91e2a40f-fe91-4c8e-9ca6-aed40e6178b2": {
+        "sheet": true,
+        "scorers": []
+      }
+    }
+  },
+  "fee0547d-61a4-49e0-ab18-f1376e4d0837": {
+    "day": "2026-11-28",
+    "teams": {
+      "7df3c3cf-94cd-4e54-bb74-b85f0f93bcb8": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "1abb4747a49d",
+            "name": "Fiona Coope",
+            "goals": 2
+          },
+          {
+            "player": "91631ac886b5",
+            "name": "Phoebe Welch",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "ffd71cd8-e6c5-45db-a32c-48d139e3c017": {
     "day": "2026-11-28",
     "teams": {

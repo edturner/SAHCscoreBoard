@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:40:32+00:00",
+  "generated_at": "2026-11-28T18:45:39+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -61,7 +61,7 @@
     "F": [
       {
         "name": "Fiona Coope",
-        "goals": 8,
+        "goals": 10,
         "squad": "8s"
       },
       {
@@ -156,6 +156,11 @@
     ],
     "F": [
       {
+        "name": "Fiona Coope",
+        "goals": 2,
+        "squad": "8s"
+      },
+      {
         "name": "Erin Hugo",
         "goals": 1,
         "squad": "2s"
@@ -169,11 +174,16 @@
         "name": "Lucy Briscoe",
         "goals": 1,
         "squad": "4s"
+      },
+      {
+        "name": "Phoebe Welch",
+        "goals": 1,
+        "squad": "8s"
       }
     ]
   },
   "coverage": {
-    "results": 176,
-    "with_team_sheet": 170
+    "results": 178,
+    "with_team_sheet": 172
   }
 }
