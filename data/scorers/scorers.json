@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T15:40:33+00:00",
+  "generated_at": "2026-11-28T15:45:22+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
@@ -9,7 +9,7 @@
     "M": [
       {
         "name": "Hamish Clark",
-        "goals": 11,
+        "goals": 12,
         "squad": "6s"
       },
       {
@@ -119,6 +119,11 @@
         "squad": "7s"
       },
       {
+        "name": "Benjamin Scott",
+        "goals": 2,
+        "squad": "6s"
+      },
+      {
         "name": "James Durham",
         "goals": 2,
         "squad": "5s"
@@ -127,6 +132,11 @@
         "name": "Benjamin West",
         "goals": 1,
         "squad": "5s"
+      },
+      {
+        "name": "Hamish Clark",
+        "goals": 1,
+        "squad": "6s"
       },
       {
         "name": "Matthew Stevens",
@@ -139,9 +149,9 @@
         "squad": "5s"
       },
       {
-        "name": "Tony Lees",
+        "name": "Sandipan Chanda",
         "goals": 1,
-        "squad": "9s"
+        "squad": "6s"
       }
     ],
     "F": [
@@ -154,6 +164,6 @@
   },
   "coverage": {
     "results": 170,
-    "with_team_sheet": 164
+    "with_team_sheet": 165
   }
 }
