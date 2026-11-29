@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:02:14.609126+00:00",
+  "generated_at": "2026-11-29T17:15:16.661527+00:00",
   "weekend": {
     "saturday": "2026-11-28",
     "sunday": "2026-11-29"
@@ -256,10 +256,10 @@
       "kickoff": "14:00",
       "division": "Open - Men's Conference Midlands",
       "location": "Away",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "a4c2ca69-ce3e-4163-8bda-440791d1e5ce",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 0,
+      "away_score": 2,
       "_ha": "a"
     }
   ]
