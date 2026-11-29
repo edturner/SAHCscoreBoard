@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29T16:45:19+00:00",
+  "generated_at": "2026-11-29T16:52:37+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-11-28",
-    "label": "Saturday 28 November"
+    "label": "Sat 28 & Sun 29 November"
   },
   "season": {
     "M": [
@@ -188,7 +188,7 @@
     ]
   },
   "coverage": {
-    "results": 180,
-    "with_team_sheet": 174
+    "results": 181,
+    "with_team_sheet": 175
   }
 }

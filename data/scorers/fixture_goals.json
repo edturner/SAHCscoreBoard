@@ -3117,5 +3117,25 @@
         ]
       }
     }
+  },
+  "a4c2ca69-ce3e-4163-8bda-440791d1e5ce": {
+    "day": "2026-11-29",
+    "teams": {
+      "d2d0b65e-bf96-476b-8d38-6d28dae65a61": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "affc4e26cb61",
+            "name": "Thomas Schanschieff",
+            "goals": 1
+          },
+          {
+            "player": "b711199a71f6",
+            "name": "Praven ashley Sivarajah",
+            "goals": 1
+          }
+        ]
+      }
+    }
   }
 }
