@@ -193,19 +193,19 @@
       "label": "Division 2 South West (2026-2027)"
     },
     "stats": {
-      "played": "10",
+      "played": "11",
       "won": "9",
       "drawn": "0",
-      "lost": "1",
-      "goalsFor": "45",
-      "goalsAgainst": "14",
-      "goalDiff": "31",
+      "lost": "2",
+      "goalsFor": "46",
+      "goalsAgainst": "20",
+      "goalDiff": "26",
       "points": "27",
-      "ppg": "2.70"
+      "ppg": "2.45"
     },
     "form": [
       {
-        "result": "W"
+        "result": "L"
       },
       {
         "result": "W"
