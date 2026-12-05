@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:02:22.260280+00:00",
+  "generated_at": "2026-12-05T17:05:16.892913+00:00",
   "weekend": {
     "saturday": "2026-12-05",
     "sunday": "2026-12-06"
@@ -59,10 +59,10 @@
       "kickoff": "15:00",
       "division": "Premier Division",
       "location": "Home",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "bb94e5e8-fc9d-4466-b7a3-6625f0fdc386",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 5,
+      "away_score": 5,
       "_ha": "h"
     },
     {
@@ -181,10 +181,10 @@
       "kickoff": "13:30",
       "division": "Division 2 South West",
       "location": "Away",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "8a85160c-d8a4-4f56-9e55-332e13d2408b",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 6,
+      "away_score": 1,
       "_ha": "a"
     },
     {
