@@ -3180,8 +3180,24 @@
     "day": "2026-12-05",
     "teams": {
       "f1c3a876-4de3-4c99-9800-171fe4667602": {
-        "sheet": false,
-        "scorers": []
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "504ba486860e",
+            "name": "Zakariah Mohammedbhai",
+            "goals": 2
+          },
+          {
+            "player": "e61c9bffdc4e",
+            "name": "Toby Coope",
+            "goals": 2
+          },
+          {
+            "player": "19604eff206d",
+            "name": "Joel Withey",
+            "goals": 1
+          }
+        ]
       }
     }
   },

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:20:23+00:00",
+  "generated_at": "2026-12-05T17:25:26+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-12-05",
@@ -16,6 +16,11 @@
         "name": "Martin Jones",
         "goals": 8,
         "squad": "5s"
+      },
+      {
+        "name": "Zakariah Mohammedbhai",
+        "goals": 8,
+        "squad": "2s"
       },
       {
         "name": "Alastair Powell",
@@ -51,11 +56,6 @@
         "name": "Oliver Bell",
         "goals": 6,
         "squad": "3s"
-      },
-      {
-        "name": "Sayan Shah",
-        "goals": 6,
-        "squad": "4s"
       }
     ],
     "F": [
@@ -114,9 +114,19 @@
   "match_day_scorers": {
     "M": [
       {
+        "name": "Toby Coope",
+        "goals": 2,
+        "squad": "2s"
+      },
+      {
         "name": "Tony Lees",
         "goals": 2,
         "squad": "9s"
+      },
+      {
+        "name": "Zakariah Mohammedbhai",
+        "goals": 2,
+        "squad": "2s"
       },
       {
         "name": "Arlo Balmforth",
@@ -132,6 +142,11 @@
         "name": "James Durham",
         "goals": 1,
         "squad": "5s"
+      },
+      {
+        "name": "Joel Withey",
+        "goals": 1,
+        "squad": "2s"
       }
     ],
     "F": [
@@ -159,6 +174,6 @@
   },
   "coverage": {
     "results": 186,
-    "with_team_sheet": 181
+    "with_team_sheet": 182
   }
 }
