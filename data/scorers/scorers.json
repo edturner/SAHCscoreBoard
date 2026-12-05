@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:45:24+00:00",
+  "generated_at": "2026-12-05T17:50:36+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-12-05",
@@ -169,11 +169,21 @@
         "name": "Helen Anton",
         "goals": 1,
         "squad": "6s"
+      },
+      {
+        "name": "Michelle White",
+        "goals": 1,
+        "squad": "7s"
+      },
+      {
+        "name": "Nicola Davies",
+        "goals": 1,
+        "squad": "7s"
       }
     ]
   },
   "coverage": {
     "results": 186,
-    "with_team_sheet": 182
+    "with_team_sheet": 183
   }
 }

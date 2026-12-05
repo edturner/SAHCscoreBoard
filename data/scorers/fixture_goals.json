@@ -3205,8 +3205,19 @@
     "day": "2026-12-05",
     "teams": {
       "1b96b793-1dd0-4e01-98b1-d07139fa44c4": {
-        "sheet": false,
-        "scorers": []
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "952af78bf0df",
+            "name": "Nicola Davies",
+            "goals": 1
+          },
+          {
+            "player": "650892e4ab1a",
+            "name": "Michelle White",
+            "goals": 1
+          }
+        ]
       }
     }
   },
