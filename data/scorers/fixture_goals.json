@@ -3111,6 +3111,26 @@
       }
     }
   },
+  "58c2c3ff-f835-4f5f-b852-6df1701b72b1": {
+    "day": "2026-12-05",
+    "teams": {
+      "2d0cbcaa-ddfe-4aa9-ba90-47f28ee800e1": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "30a74c54e4d6",
+            "name": "Tony Lees",
+            "goals": 2
+          },
+          {
+            "player": "ca117fc10bb3",
+            "name": "Arlo Balmforth",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "7be67819-c04d-46cb-9b26-187c3dd27de2": {
     "day": "2026-12-05",
     "teams": {
@@ -3120,6 +3140,21 @@
           {
             "player": "52a8313a3c57",
             "name": "Ava Furner",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
+  "ffdf9d2d-5d34-4bed-973c-d32ca05b64f3": {
+    "day": "2026-12-05",
+    "teams": {
+      "30cc8f2b-3eae-47fb-a5fb-f0b976c3d3a2": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "7697c93bce3b",
+            "name": "Helen Anton",
             "goals": 1
           }
         ]

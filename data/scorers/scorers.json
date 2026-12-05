@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T13:00:24+00:00",
+  "generated_at": "2026-12-05T13:02:30+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-12-05",
@@ -112,17 +112,33 @@
     ]
   },
   "match_day_scorers": {
-    "M": [],
+    "M": [
+      {
+        "name": "Tony Lees",
+        "goals": 2,
+        "squad": "9s"
+      },
+      {
+        "name": "Arlo Balmforth",
+        "goals": 1,
+        "squad": "9s"
+      }
+    ],
     "F": [
       {
         "name": "Ava Furner",
         "goals": 1,
         "squad": "5s"
+      },
+      {
+        "name": "Helen Anton",
+        "goals": 1,
+        "squad": "6s"
       }
     ]
   },
   "coverage": {
-    "results": 179,
-    "with_team_sheet": 176
+    "results": 181,
+    "with_team_sheet": 178
   }
 }
