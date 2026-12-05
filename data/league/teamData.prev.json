@@ -316,7 +316,7 @@
     },
     "form": [
       {
-        "result": "W"
+        "result": "L"
       },
       {
         "result": "W"
@@ -415,15 +415,15 @@
       "label": "Division 5 South West (2026-2027)"
     },
     "stats": {
-      "played": "10",
+      "played": "11",
       "won": "3",
       "drawn": "3",
-      "lost": "4",
-      "goalsFor": "18",
-      "goalsAgainst": "27",
-      "goalDiff": "-9",
+      "lost": "5",
+      "goalsFor": "19",
+      "goalsAgainst": "32",
+      "goalDiff": "-13",
       "points": "12",
-      "ppg": "1.20"
+      "ppg": "1.09"
     },
     "form": [
       {
