@@ -3176,6 +3176,36 @@
       }
     }
   },
+  "ad2d192d-70a5-4875-86da-dc0c8dca6c49": {
+    "day": "2026-12-05",
+    "teams": {
+      "b00d4fe3-eacf-4b31-92cf-4ec4798eb44e": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "f00f8a4c42b1",
+            "name": "Amy Kee",
+            "goals": 2
+          },
+          {
+            "player": "344492f546df",
+            "name": "Annie Barratt",
+            "goals": 1
+          },
+          {
+            "player": "407b53492ce6",
+            "name": "Harriet Burdett",
+            "goals": 1
+          },
+          {
+            "player": "06c4616784d9",
+            "name": "Jo weston",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "bb94e5e8-fc9d-4466-b7a3-6625f0fdc386": {
     "day": "2026-12-05",
     "teams": {

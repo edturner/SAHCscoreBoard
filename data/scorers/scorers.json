@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:05:22+00:00",
+  "generated_at": "2026-12-05T18:10:24+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-12-05",
@@ -65,12 +65,17 @@
         "squad": "8s"
       },
       {
+        "name": "Annie Barratt",
+        "goals": 7,
+        "squad": "3s"
+      },
+      {
         "name": "Alicia Gibson",
         "goals": 6,
         "squad": "3s"
       },
       {
-        "name": "Annie Barratt",
+        "name": "Amy Kee",
         "goals": 6,
         "squad": "3s"
       },
@@ -87,11 +92,6 @@
       {
         "name": "Sarah Embrey",
         "goals": 5,
-        "squad": "3s"
-      },
-      {
-        "name": "Amy Kee",
-        "goals": 4,
         "squad": "3s"
       },
       {
@@ -151,6 +151,16 @@
     ],
     "F": [
       {
+        "name": "Amy Kee",
+        "goals": 2,
+        "squad": "3s"
+      },
+      {
+        "name": "Annie Barratt",
+        "goals": 1,
+        "squad": "3s"
+      },
+      {
         "name": "Ava Furner",
         "goals": 1,
         "squad": "5s"
@@ -166,24 +176,24 @@
         "squad": "8s"
       },
       {
+        "name": "Harriet Burdett",
+        "goals": 1,
+        "squad": "3s"
+      },
+      {
         "name": "Helen Anton",
         "goals": 1,
         "squad": "6s"
       },
       {
-        "name": "Michelle White",
+        "name": "Jo weston",
         "goals": 1,
-        "squad": "7s"
-      },
-      {
-        "name": "Nicola Davies",
-        "goals": 1,
-        "squad": "7s"
+        "squad": "3s"
       }
     ]
   },
   "coverage": {
-    "results": 186,
-    "with_team_sheet": 183
+    "results": 187,
+    "with_team_sheet": 184
   }
 }
