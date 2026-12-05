@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-05T12:30:26+00:00",
+  "generated_at": "2026-12-05T12:32:36+00:00",
   "season_label": "2026/27 season",
   "match_day": {
-    "date": "2026-11-28",
-    "label": "Sat 28 & Sun 29 November"
+    "date": "2026-12-05",
+    "label": "Saturday 5 December"
   },
   "season": {
     "M": [
@@ -112,83 +112,17 @@
     ]
   },
   "match_day_scorers": {
-    "M": [
-      {
-        "name": "Samuel Davey",
-        "goals": 4,
-        "squad": "7s"
-      },
-      {
-        "name": "Benjamin Scott",
-        "goals": 2,
-        "squad": "6s"
-      },
-      {
-        "name": "Ed Turner",
-        "goals": 2,
-        "squad": "3s"
-      },
-      {
-        "name": "James Durham",
-        "goals": 2,
-        "squad": "5s"
-      },
-      {
-        "name": "Benjamin West",
-        "goals": 1,
-        "squad": "5s"
-      },
-      {
-        "name": "Bob Morris",
-        "goals": 1,
-        "squad": "8s"
-      },
-      {
-        "name": "Edward Burns",
-        "goals": 1,
-        "squad": "3s"
-      },
-      {
-        "name": "Hamish Clark",
-        "goals": 1,
-        "squad": "6s"
-      }
-    ],
+    "M": [],
     "F": [
       {
-        "name": "Fiona Coope",
-        "goals": 2,
-        "squad": "8s"
-      },
-      {
-        "name": "Amy Kee",
+        "name": "Ava Furner",
         "goals": 1,
-        "squad": "3s"
-      },
-      {
-        "name": "Erin Hugo",
-        "goals": 1,
-        "squad": "2s"
-      },
-      {
-        "name": "Louise Wilding",
-        "goals": 1,
-        "squad": "6s"
-      },
-      {
-        "name": "Lucy Briscoe",
-        "goals": 1,
-        "squad": "4s"
-      },
-      {
-        "name": "Phoebe Welch",
-        "goals": 1,
-        "squad": "8s"
+        "squad": "5s"
       }
     ]
   },
   "coverage": {
-    "results": 178,
-    "with_team_sheet": 175
+    "results": 179,
+    "with_team_sheet": 176
   }
 }

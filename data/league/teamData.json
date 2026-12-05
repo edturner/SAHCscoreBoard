@@ -341,17 +341,20 @@
       "label": "Division 3 South West (2026-2027)"
     },
     "stats": {
-      "played": "11",
+      "played": "12",
       "won": "4",
-      "drawn": "3",
+      "drawn": "4",
       "lost": "4",
-      "goalsFor": "11",
-      "goalsAgainst": "13",
+      "goalsFor": "12",
+      "goalsAgainst": "14",
       "goalDiff": "-2",
-      "points": "15",
-      "ppg": "1.36"
+      "points": "16",
+      "ppg": "1.33"
     },
     "form": [
+      {
+        "result": "D"
+      },
       {
         "result": "W"
       },
@@ -363,9 +366,6 @@
       },
       {
         "result": "W"
-      },
-      {
-        "result": "D"
       }
     ]
   },

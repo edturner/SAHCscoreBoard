@@ -3110,5 +3110,20 @@
         ]
       }
     }
+  },
+  "7be67819-c04d-46cb-9b26-187c3dd27de2": {
+    "day": "2026-12-05",
+    "teams": {
+      "91e2a40f-fe91-4c8e-9ca6-aed40e6178b2": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "52a8313a3c57",
+            "name": "Ava Furner",
+            "goals": 1
+          }
+        ]
+      }
+    }
   }
 }
