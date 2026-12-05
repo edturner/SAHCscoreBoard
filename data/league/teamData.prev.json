@@ -82,28 +82,28 @@
       "label": "Premier Division (2026-2027)"
     },
     "stats": {
-      "played": "10",
+      "played": "11",
       "won": "2",
-      "drawn": "2",
+      "drawn": "3",
       "lost": "6",
-      "goalsFor": "17",
-      "goalsAgainst": "30",
+      "goalsFor": "22",
+      "goalsAgainst": "35",
       "goalDiff": "-13",
-      "points": "8",
-      "ppg": "0.80"
+      "points": "9",
+      "ppg": "0.82"
     },
     "form": [
       {
-        "result": "L"
-      },
-      {
-        "result": "L"
-      },
-      {
-        "result": "L"
-      },
-      {
         "result": "D"
+      },
+      {
+        "result": "L"
+      },
+      {
+        "result": "L"
+      },
+      {
+        "result": "L"
       },
       {
         "result": "D"
@@ -156,15 +156,15 @@
       "label": "Division 2 South West (2026-2027)"
     },
     "stats": {
-      "played": "9",
-      "won": "7",
+      "played": "10",
+      "won": "8",
       "drawn": "1",
       "lost": "1",
-      "goalsFor": "40",
-      "goalsAgainst": "15",
-      "goalDiff": "25",
-      "points": "22",
-      "ppg": "2.44"
+      "goalsFor": "46",
+      "goalsAgainst": "19",
+      "goalDiff": "27",
+      "points": "25",
+      "ppg": "2.50"
     },
     "form": [
       {
