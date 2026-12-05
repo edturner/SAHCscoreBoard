@@ -3161,6 +3161,35 @@
       }
     }
   },
+  "c7efb481-0d0d-481e-837b-c5334b6c44b8": {
+    "day": "2026-12-05",
+    "teams": {
+      "1b96b793-1dd0-4e01-98b1-d07139fa44c4": {
+        "sheet": false,
+        "scorers": []
+      }
+    }
+  },
+  "e52c41c7-983a-4a70-9d5c-9cb80f6c1ef5": {
+    "day": "2026-12-05",
+    "teams": {
+      "7df3c3cf-94cd-4e54-bb74-b85f0f93bcb8": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "1abb4747a49d",
+            "name": "Fiona Coope",
+            "goals": 1
+          },
+          {
+            "player": "d9201cb8762d",
+            "name": "Emma Edgell",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "ffdf9d2d-5d34-4bed-973c-d32ca05b64f3": {
     "day": "2026-12-05",
     "teams": {
