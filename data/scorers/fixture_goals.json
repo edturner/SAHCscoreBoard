@@ -3161,6 +3161,21 @@
       }
     }
   },
+  "8a85160c-d8a4-4f56-9e55-332e13d2408b": {
+    "day": "2026-12-05",
+    "teams": {
+      "39486394-dad6-4e98-b4fb-6cc03cbc7910": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "9e5667055169",
+            "name": "David Williams",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "c7efb481-0d0d-481e-837b-c5334b6c44b8": {
     "day": "2026-12-05",
     "teams": {
