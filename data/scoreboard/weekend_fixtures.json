@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T03:57:09.903587+00:00",
+  "generated_at": "2026-12-05T09:00:16.739622+00:00",
   "weekend": {
     "saturday": "2026-12-05",
     "sunday": "2026-12-06"
@@ -31,21 +31,6 @@
       "location": "Home",
       "status": "Scheduled",
       "fixtureId": "5677789f-c45f-4d59-a5cd-50e4f744e6a4",
-      "home_score": null,
-      "away_score": null,
-      "_ha": "h"
-    },
-    {
-      "date": "2026-12-05T13:00:00",
-      "team": "St Albans 2 (F)",
-      "category": "women",
-      "home_team": "St Albans 2",
-      "away_team": "Braintree 1",
-      "kickoff": "13:00",
-      "division": "Premier Division",
-      "location": "Home",
-      "status": "Scheduled",
-      "fixtureId": "6cbf36a4-c1f3-4c9a-9dc1-9bb5c6601f51",
       "home_score": null,
       "away_score": null,
       "_ha": "h"
