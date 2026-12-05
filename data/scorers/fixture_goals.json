@@ -3126,6 +3126,41 @@
       }
     }
   },
+  "5109bb83-8ab7-41c3-8b6e-256a1d6d42a3": {
+    "day": "2026-12-05",
+    "teams": {
+      "3896f4e5-7d73-483b-b735-31f976ed7312": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "a827681b641e",
+            "name": "Duncan Anderson",
+            "goals": 1
+          },
+          {
+            "player": "5c88d9e2c0f5",
+            "name": "Sandipan Chanda",
+            "goals": 1
+          },
+          {
+            "player": "817fd295415a",
+            "name": "Hamish Clark",
+            "goals": 1
+          },
+          {
+            "player": "c384219def05",
+            "name": "Jamie Rowland",
+            "goals": 1
+          },
+          {
+            "player": "2d8a30e4d66f",
+            "name": "Jamie Perkins",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "5677789f-c45f-4d59-a5cd-50e4f744e6a4": {
     "day": "2026-12-05",
     "teams": {
@@ -3176,6 +3211,41 @@
       }
     }
   },
+  "81120b08-d5c6-4999-8bd6-68259b39a443": {
+    "day": "2026-12-05",
+    "teams": {
+      "3d7ecaa8-5810-4721-9e4c-a8cea9ff8581": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "8594a6a42e32",
+            "name": "Jack Howard",
+            "goals": 1
+          },
+          {
+            "player": "f05bf55b8083",
+            "name": "Richard Coope",
+            "goals": 1
+          },
+          {
+            "player": "54bb5116efc3",
+            "name": "Nicholas Barton",
+            "goals": 1
+          },
+          {
+            "player": "91f359a3d87a",
+            "name": "Sachin Jallport",
+            "goals": 1
+          },
+          {
+            "player": "a515364ed708",
+            "name": "Adam Wells",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "8a85160c-d8a4-4f56-9e55-332e13d2408b": {
     "day": "2026-12-05",
     "teams": {
@@ -3188,6 +3258,45 @@
             "goals": 1
           }
         ]
+      }
+    }
+  },
+  "9d5d799e-3d5d-43e7-856c-52b71c488fbe": {
+    "day": "2026-12-05",
+    "teams": {
+      "e61f49a1-4ebb-4d1e-b346-bbfe5e7763a5": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "28a1ee9b4608",
+            "name": "Lucy Wilson",
+            "goals": 1
+          },
+          {
+            "player": "b6cc48a0c2a7",
+            "name": "Lucy Briscoe",
+            "goals": 1
+          },
+          {
+            "player": "379dec262df1",
+            "name": "Elizabeth Cleverly",
+            "goals": 1
+          },
+          {
+            "player": "fd96b2a5b79c",
+            "name": "Eliza Peters",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
+  "9e3c06e3-8697-4622-a706-700ecc3b90e8": {
+    "day": "2026-12-05",
+    "teams": {
+      "5949dcf2-d51f-4e27-9bd3-0639e58261c6": {
+        "sheet": true,
+        "scorers": []
       }
     }
   },
