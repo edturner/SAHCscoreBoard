@@ -3111,6 +3111,21 @@
       }
     }
   },
+  "5677789f-c45f-4d59-a5cd-50e4f744e6a4": {
+    "day": "2026-12-05",
+    "teams": {
+      "f657d2bb-dafe-4b84-8b33-2c51c690bd5c": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "3c6ffea0dc16",
+            "name": "James Durham",
+            "goals": 1
+          }
+        ]
+      }
+    }
+  },
   "58c2c3ff-f835-4f5f-b852-6df1701b72b1": {
     "day": "2026-12-05",
     "teams": {
