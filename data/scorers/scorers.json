@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:10:24+00:00",
+  "generated_at": "2026-12-05T18:15:29+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-12-05",
@@ -16,6 +16,11 @@
         "name": "Martin Jones",
         "goals": 8,
         "squad": "5s"
+      },
+      {
+        "name": "Samuel Davey",
+        "goals": 8,
+        "squad": "7s"
       },
       {
         "name": "Zakariah Mohammedbhai",
@@ -36,11 +41,6 @@
         "name": "Freddie Merriden",
         "goals": 7,
         "squad": "5s"
-      },
-      {
-        "name": "Samuel Davey",
-        "goals": 7,
-        "squad": "7s"
       },
       {
         "name": "James Durham",
@@ -147,6 +147,11 @@
         "name": "Joel Withey",
         "goals": 1,
         "squad": "2s"
+      },
+      {
+        "name": "Samuel Davey",
+        "goals": 1,
+        "squad": "7s"
       }
     ],
     "F": [
@@ -193,7 +198,7 @@
     ]
   },
   "coverage": {
-    "results": 187,
-    "with_team_sheet": 184
+    "results": 188,
+    "with_team_sheet": 185
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:10:13.476861+00:00",
+  "generated_at": "2026-12-05T18:15:13.479135+00:00",
   "weekend": {
     "saturday": "2026-12-05",
     "sunday": "2026-12-06"
@@ -74,10 +74,10 @@
       "kickoff": "15:00",
       "division": "Division 5 South West",
       "location": "Home",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "0ce514df-9835-41d5-9d7c-62612630e531",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 3,
+      "away_score": 1,
       "_ha": "h"
     },
     {
