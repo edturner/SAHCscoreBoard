@@ -3409,5 +3409,25 @@
         ]
       }
     }
+  },
+  "2a7aaf17-1aa0-4ac8-9b5b-b52794ed5e4a": {
+    "day": "2026-12-09",
+    "teams": {
+      "b00d4fe3-eacf-4b31-92cf-4ec4798eb44e": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "f00f8a4c42b1",
+            "name": "Amy Kee",
+            "goals": 1
+          },
+          {
+            "player": "06c4616784d9",
+            "name": "Jo weston",
+            "goals": 1
+          }
+        ]
+      }
+    }
   }
 }

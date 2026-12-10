@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09T08:15:28+00:00",
+  "generated_at": "2026-12-10T17:47:16+00:00",
   "season_label": "2026/27 season",
   "match_day": {
-    "date": "2026-12-05",
-    "label": "Saturday 5 December"
+    "date": "2026-12-09",
+    "label": "Wednesday 9 December"
   },
   "season": {
     "M": [
@@ -65,17 +65,17 @@
         "squad": "8s"
       },
       {
+        "name": "Amy Kee",
+        "goals": 7,
+        "squad": "3s"
+      },
+      {
         "name": "Annie Barratt",
         "goals": 7,
         "squad": "3s"
       },
       {
         "name": "Alicia Gibson",
-        "goals": 6,
-        "squad": "3s"
-      },
-      {
-        "name": "Amy Kee",
         "goals": 6,
         "squad": "3s"
       },
@@ -112,93 +112,22 @@
     ]
   },
   "match_day_scorers": {
-    "M": [
-      {
-        "name": "Toby Coope",
-        "goals": 2,
-        "squad": "2s"
-      },
-      {
-        "name": "Tony Lees",
-        "goals": 2,
-        "squad": "9s"
-      },
-      {
-        "name": "Zakariah Mohammedbhai",
-        "goals": 2,
-        "squad": "2s"
-      },
-      {
-        "name": "Adam Wells",
-        "goals": 1,
-        "squad": "4s"
-      },
-      {
-        "name": "Arlo Balmforth",
-        "goals": 1,
-        "squad": "9s"
-      },
-      {
-        "name": "David Williams",
-        "goals": 1,
-        "squad": "3s"
-      },
-      {
-        "name": "Duncan Anderson",
-        "goals": 1,
-        "squad": "6s"
-      },
-      {
-        "name": "Hamish Clark",
-        "goals": 1,
-        "squad": "6s"
-      }
-    ],
+    "M": [],
     "F": [
       {
         "name": "Amy Kee",
-        "goals": 2,
-        "squad": "3s"
-      },
-      {
-        "name": "Annie Barratt",
         "goals": 1,
         "squad": "3s"
       },
       {
-        "name": "Ava Furner",
-        "goals": 1,
-        "squad": "5s"
-      },
-      {
-        "name": "Eliza Peters",
-        "goals": 1,
-        "squad": "4s"
-      },
-      {
-        "name": "Elizabeth Cleverly",
-        "goals": 1,
-        "squad": "4s"
-      },
-      {
-        "name": "Emma Edgell",
-        "goals": 1,
-        "squad": "8s"
-      },
-      {
-        "name": "Fiona Coope",
-        "goals": 1,
-        "squad": "8s"
-      },
-      {
-        "name": "Harriet Burdett",
+        "name": "Jo weston",
         "goals": 1,
         "squad": "3s"
       }
     ]
   },
   "coverage": {
-    "results": 192,
-    "with_team_sheet": 189
+    "results": 193,
+    "with_team_sheet": 190
   }
 }
