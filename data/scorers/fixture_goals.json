@@ -3434,8 +3434,29 @@
     "day": "2026-12-12",
     "teams": {
       "39486394-dad6-4e98-b4fb-6cc03cbc7910": {
-        "sheet": false,
-        "scorers": []
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "98c18990eac6",
+            "name": "Adam Tyrrell",
+            "goals": 1
+          },
+          {
+            "player": "c3912f4a54ff",
+            "name": "Edward Burns",
+            "goals": 1
+          },
+          {
+            "player": "26992ca50be2",
+            "name": "Steve George",
+            "goals": 1
+          },
+          {
+            "player": "d2b3d5cb7890",
+            "name": "Oliver Bell",
+            "goals": 1
+          }
+        ]
       }
     }
   },

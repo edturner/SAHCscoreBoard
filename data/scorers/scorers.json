@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:32:28+00:00",
+  "generated_at": "2026-12-12T19:35:23+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-12-12",
@@ -48,14 +48,14 @@
         "squad": "5s"
       },
       {
+        "name": "Oliver Bell",
+        "goals": 7,
+        "squad": "3s"
+      },
+      {
         "name": "Benjamin West",
         "goals": 6,
         "squad": "5s"
-      },
-      {
-        "name": "Miles Brooke-Williams",
-        "goals": 6,
-        "squad": "9s"
       }
     ],
     "F": [
@@ -124,6 +124,16 @@
         "squad": "5s"
       },
       {
+        "name": "Adam Tyrrell",
+        "goals": 1,
+        "squad": "3s"
+      },
+      {
+        "name": "Edward Burns",
+        "goals": 1,
+        "squad": "3s"
+      },
+      {
         "name": "Freddie Merriden",
         "goals": 1,
         "squad": "5s"
@@ -140,11 +150,6 @@
       },
       {
         "name": "Matthew Hatfield",
-        "goals": 1,
-        "squad": "5s"
-      },
-      {
-        "name": "Troy Barrett",
         "goals": 1,
         "squad": "5s"
       }
@@ -164,6 +169,6 @@
   },
   "coverage": {
     "results": 198,
-    "with_team_sheet": 194
+    "with_team_sheet": 195
   }
 }
