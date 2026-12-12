@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:10:22+00:00",
+  "generated_at": "2026-12-12T18:15:49+00:00",
   "season_label": "2026/27 season",
   "match_day": {
     "date": "2026-12-12",
@@ -14,6 +14,11 @@
       },
       {
         "name": "Martin Jones",
+        "goals": 10,
+        "squad": "5s"
+      },
+      {
+        "name": "Freddie Merriden",
         "goals": 8,
         "squad": "5s"
       },
@@ -38,12 +43,12 @@
         "squad": "3s"
       },
       {
-        "name": "Freddie Merriden",
+        "name": "James Durham",
         "goals": 7,
         "squad": "5s"
       },
       {
-        "name": "James Durham",
+        "name": "Benjamin West",
         "goals": 6,
         "squad": "5s"
       },
@@ -51,11 +56,6 @@
         "name": "Miles Brooke-Williams",
         "goals": 6,
         "squad": "9s"
-      },
-      {
-        "name": "Oliver Bell",
-        "goals": 6,
-        "squad": "3s"
       }
     ],
     "F": [
@@ -112,7 +112,43 @@
     ]
   },
   "match_day_scorers": {
-    "M": [],
+    "M": [
+      {
+        "name": "Benjamin West",
+        "goals": 2,
+        "squad": "5s"
+      },
+      {
+        "name": "Martin Jones",
+        "goals": 2,
+        "squad": "5s"
+      },
+      {
+        "name": "Freddie Merriden",
+        "goals": 1,
+        "squad": "5s"
+      },
+      {
+        "name": "James Durham",
+        "goals": 1,
+        "squad": "5s"
+      },
+      {
+        "name": "Matt Metcalfe",
+        "goals": 1,
+        "squad": "5s"
+      },
+      {
+        "name": "Matthew Hatfield",
+        "goals": 1,
+        "squad": "5s"
+      },
+      {
+        "name": "Troy Barrett",
+        "goals": 1,
+        "squad": "5s"
+      }
+    ],
     "F": [
       {
         "name": "Amy Kee",
@@ -127,7 +163,7 @@
     ]
   },
   "coverage": {
-    "results": 197,
-    "with_team_sheet": 193
+    "results": 198,
+    "with_team_sheet": 194
   }
 }
