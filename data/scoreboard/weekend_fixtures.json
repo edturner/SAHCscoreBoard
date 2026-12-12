@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T15:20:26.943467+00:00",
+  "generated_at": "2026-12-12T15:25:22.296632+00:00",
   "weekend": {
     "saturday": "2026-12-12",
     "sunday": "2026-12-13"
@@ -29,10 +29,10 @@
       "kickoff": "13:00",
       "division": "Division 2 South West",
       "location": "Home",
-      "status": "Scheduled",
+      "status": "Played",
       "fixtureId": "2e30e46a-7acb-432f-860d-3b176c52eeba",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 4,
+      "away_score": 0,
       "_ha": "h"
     },
     {
