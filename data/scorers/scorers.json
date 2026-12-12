@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T14:02:28+00:00",
+  "generated_at": "2026-12-12T14:05:26+00:00",
   "season_label": "2026/27 season",
   "match_day": {
-    "date": "2026-12-09",
-    "label": "Wednesday 9 December"
+    "date": "2026-12-12",
+    "label": "Saturday 12 December"
   },
   "season": {
     "M": [
@@ -66,11 +66,16 @@
       },
       {
         "name": "Amy Kee",
-        "goals": 7,
+        "goals": 8,
         "squad": "3s"
       },
       {
         "name": "Annie Barratt",
+        "goals": 7,
+        "squad": "3s"
+      },
+      {
+        "name": "Sammie Archer-Overall",
         "goals": 7,
         "squad": "3s"
       },
@@ -83,11 +88,6 @@
         "name": "Louise Wilding",
         "goals": 6,
         "squad": "6s"
-      },
-      {
-        "name": "Sammie Archer-Overall",
-        "goals": 6,
-        "squad": "3s"
       },
       {
         "name": "Sarah Embrey",
@@ -120,14 +120,14 @@
         "squad": "3s"
       },
       {
-        "name": "Jo weston",
+        "name": "Sammie Archer-Overall",
         "goals": 1,
         "squad": "3s"
       }
     ]
   },
   "coverage": {
-    "results": 193,
-    "with_team_sheet": 190
+    "results": 194,
+    "with_team_sheet": 191
   }
 }

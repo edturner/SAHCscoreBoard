@@ -3429,5 +3429,25 @@
         ]
       }
     }
+  },
+  "fdd1a846-5a2a-4333-9a97-c03a87ce48b2": {
+    "day": "2026-12-12",
+    "teams": {
+      "b00d4fe3-eacf-4b31-92cf-4ec4798eb44e": {
+        "sheet": true,
+        "scorers": [
+          {
+            "player": "4ecd811e8ba4",
+            "name": "Sammie Archer-Overall",
+            "goals": 1
+          },
+          {
+            "player": "f00f8a4c42b1",
+            "name": "Amy Kee",
+            "goals": 1
+          }
+        ]
+      }
+    }
   }
 }
