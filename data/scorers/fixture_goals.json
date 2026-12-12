@@ -3443,7 +3443,7 @@
     "day": "2026-12-12",
     "teams": {
       "1b96b793-1dd0-4e01-98b1-d07139fa44c4": {
-        "sheet": false,
+        "sheet": true,
         "scorers": []
       }
     }
