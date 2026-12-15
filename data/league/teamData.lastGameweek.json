@@ -97,16 +97,16 @@
         "result": "D"
       },
       {
-        "result": "L"
-      },
-      {
-        "result": "L"
-      },
-      {
-        "result": "L"
-      },
-      {
         "result": "D"
+      },
+      {
+        "result": "L"
+      },
+      {
+        "result": "L"
+      },
+      {
+        "result": "L"
       }
     ]
   },
@@ -156,28 +156,28 @@
       "label": "Division 2 South West (2026-2027)"
     },
     "stats": {
-      "played": "10",
-      "won": "8",
+      "played": "12",
+      "won": "10",
       "drawn": "1",
       "lost": "1",
-      "goalsFor": "46",
-      "goalsAgainst": "19",
-      "goalDiff": "27",
-      "points": "25",
-      "ppg": "2.50"
+      "goalsFor": "50",
+      "goalsAgainst": "21",
+      "goalDiff": "29",
+      "points": "31",
+      "ppg": "2.58"
     },
     "form": [
       {
         "result": "W"
       },
       {
+        "result": "W"
+      },
+      {
+        "result": "W"
+      },
+      {
         "result": "L"
-      },
-      {
-        "result": "W"
-      },
-      {
-        "result": "W"
       },
       {
         "result": "W"
@@ -193,22 +193,22 @@
       "label": "Division 2 South West (2026-2027)"
     },
     "stats": {
-      "played": "11",
-      "won": "9",
+      "played": "12",
+      "won": "10",
       "drawn": "0",
       "lost": "2",
-      "goalsFor": "46",
+      "goalsFor": "50",
       "goalsAgainst": "20",
-      "goalDiff": "26",
-      "points": "27",
-      "ppg": "2.45"
+      "goalDiff": "30",
+      "points": "30",
+      "ppg": "2.50"
     },
     "form": [
       {
-        "result": "L"
+        "result": "W"
       },
       {
-        "result": "W"
+        "result": "L"
       },
       {
         "result": "W"
@@ -304,22 +304,22 @@
       "label": "Division 4 South West (2026-2027)"
     },
     "stats": {
-      "played": "11",
-      "won": "9",
+      "played": "12",
+      "won": "10",
       "drawn": "0",
       "lost": "2",
-      "goalsFor": "33",
+      "goalsFor": "42",
       "goalsAgainst": "11",
-      "goalDiff": "22",
-      "points": "27",
-      "ppg": "2.45"
+      "goalDiff": "31",
+      "points": "30",
+      "ppg": "2.50"
     },
     "form": [
       {
-        "result": "L"
+        "result": "W"
       },
       {
-        "result": "W"
+        "result": "L"
       },
       {
         "result": "W"
@@ -489,22 +489,22 @@
       "label": "Division 5 South West (2026-2027)"
     },
     "stats": {
-      "played": "11",
+      "played": "12",
       "won": "6",
       "drawn": "2",
-      "lost": "3",
+      "lost": "4",
       "goalsFor": "23",
-      "goalsAgainst": "12",
-      "goalDiff": "11",
+      "goalsAgainst": "15",
+      "goalDiff": "8",
       "points": "20",
-      "ppg": "1.82"
+      "ppg": "1.67"
     },
     "form": [
       {
         "result": "L"
       },
       {
-        "result": "W"
+        "result": "L"
       },
       {
         "result": "W"
