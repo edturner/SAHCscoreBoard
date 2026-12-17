@@ -1,86 +1,9 @@
 {
-  "generated_at": "2026-12-16T08:15:21.236463+00:00",
+  "generated_at": "2026-12-17T09:20:16.508328+00:00",
   "weekend": {
-    "saturday": "2026-12-12",
-    "sunday": "2026-12-13"
+    "saturday": "2026-12-19",
+    "sunday": "2026-12-20"
   },
-  "home": [
-    {
-      "date": "2026-12-12T11:30:00",
-      "team": "St Albans 7 (F)",
-      "category": "women",
-      "home_team": "St Albans 7",
-      "away_team": "Hertford 4",
-      "kickoff": "11:30",
-      "division": "Division 5 South West",
-      "location": "Home",
-      "status": "Played",
-      "fixtureId": "924619ad-55c0-470b-8df1-30d78c0e5c4f",
-      "home_score": 0,
-      "away_score": 3,
-      "_ha": "h"
-    },
-    {
-      "date": "2026-12-12T13:00:00",
-      "team": "St Albans 3 (M)",
-      "category": "men",
-      "home_team": "St Albans 3",
-      "away_team": "Shefford & Sandy 1",
-      "kickoff": "13:00",
-      "division": "Division 2 South West",
-      "location": "Home",
-      "status": "Played",
-      "fixtureId": "2e30e46a-7acb-432f-860d-3b176c52eeba",
-      "home_score": 4,
-      "away_score": 0,
-      "_ha": "h"
-    },
-    {
-      "date": "2026-12-12T14:30:00",
-      "team": "St Albans 5 (M)",
-      "category": "men",
-      "home_team": "St Albans 5",
-      "away_team": "Luton Town 2",
-      "kickoff": "14:30",
-      "division": "Division 4 South West",
-      "location": "Home",
-      "status": "Played",
-      "fixtureId": "9fc30937-a479-4631-8fbf-98cbfe409ce0",
-      "home_score": 9,
-      "away_score": 0,
-      "_ha": "h"
-    }
-  ],
-  "away": [
-    {
-      "date": "2026-12-12T11:30:00",
-      "team": "St Albans 3 (F)",
-      "category": "women",
-      "home_team": "Shefford & Sandy 1",
-      "away_team": "St Albans 3",
-      "kickoff": "11:30",
-      "division": "Division 2 South West",
-      "location": "Away",
-      "status": "Played",
-      "fixtureId": "fdd1a846-5a2a-4333-9a97-c03a87ce48b2",
-      "home_score": 1,
-      "away_score": 2,
-      "_ha": "a"
-    },
-    {
-      "date": "2026-12-12T14:00:00",
-      "team": "St Albans 2 (M)",
-      "category": "men",
-      "home_team": "Dereham 1",
-      "away_team": "St Albans 2",
-      "kickoff": "14:00",
-      "division": "Premier Division",
-      "location": "Away",
-      "status": "Played",
-      "fixtureId": "ff04a43b-28e0-4952-ace2-1c7fbb8528bd",
-      "home_score": 0,
-      "away_score": 0,
-      "_ha": "a"
-    }
-  ]
+  "home": [],
+  "away": []
 }
